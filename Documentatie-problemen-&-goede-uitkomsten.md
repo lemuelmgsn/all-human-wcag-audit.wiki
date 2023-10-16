@@ -4,14 +4,26 @@
 
 Achtergrond en voorgrondkleuren hebben onvoldoende contrastverhouding
 
-### Names and labels
+### Namen en labels
 
 Links hebben geen herkenbare naam
 
-### Navigation
+### Navigatie
 
 Heading elementen staan niet in opeenvolgend aflopende volgorde
 
 
 
-# Goede uitkomsten
+
+
+
+
+
+
+
+
+
+
+
+
+
