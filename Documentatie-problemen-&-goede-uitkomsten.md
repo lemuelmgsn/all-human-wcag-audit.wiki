@@ -24,6 +24,19 @@ heading elementen staan niet in een opeenvolgend aflopende volgorde waardoor het
 
 Oplossing in code: Niet van een h1 naar een h3 gaan bijvoorbeeld
 
+# Goede uitkomsten
+
+### Lang attribute
+
+* <html> element has a [lang] attribute
+
+Als een pagina geen lang-attribuut specificeert, gaat een schermlezer ervan uit dat de pagina de standaardtaal heeft die de gebruiker heeft gekozen bij het instellen van de schermlezer. Als de pagina niet daadwerkelijk in de standaardtaal is, kondigt de schermlezer de tekst van de pagina mogelijk niet correct aan.
+
+### List items hebben parent elementen.
+
+* List items li are contained within ul, ol or menu parent elements
+
+Schermlezers vereisen dat lijstitems li zich in een bovenliggend ul, ol of menu bevinden om correct te kunnen worden aangekondigd.
 
 
 
