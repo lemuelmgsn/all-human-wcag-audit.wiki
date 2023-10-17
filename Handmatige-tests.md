@@ -17,6 +17,14 @@ Ja, je kan headings, foto's en video's niet selecteren.
 
 ## Screenreader key-points
 
+* **Reads elements in a logical order**
+
+Nee, de screenreader werkt uberhaupt niet heel goed.
+
+* **All images have a proper alt text**
+
+Ja, ik heb in de inspect gekeken en de meeste foto's hebben een alt-tekst zodat screenreaders weten wat er staat.
+
 ## Interactive elements should be recognizable
 
 * **Interactive elements like links and buttons should indicate their purpose and state**
