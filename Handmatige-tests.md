@@ -17,4 +17,22 @@ Ja, je kan headings, foto's en video's niet selecteren.
 
 ## Screenreader key-points
 
-## 
+## Interactive elements should be recognizable
+
+* **Interactive elements like links and buttons should indicate their purpose and state**
+
+Nee, als je door de website tabt worden geselecteerde elementen niet aangegeven met een indicator. Alleen bij artikelen van bijv. facebook worden wel indicators gegeven. Met screenreaders worden ze wel aangegeven met een indicator.
+
+* **Similar to the focus requirement, interactive elements like links and buttons require a hover state**
+
+Nee, net als bovenstaand hebben alleen artikelen een hover state.
+
+## Headings and Landmarks
+
+* **Proper use of h1-h6 hierarchy**
+
+h1-h6 hierarchie wordt niet goed gebruik van gemaakt, ik zie geen h1's in de inspect.
+
+* **Use landmark elements and roles so users can bypass repetitive content**
+
+Nee, als ik in de inspect kijk zie ik alleen super veel divs.
