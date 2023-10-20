@@ -12,9 +12,9 @@ Oplossing in code: De contrast checken en de tekst -en achtergrond kleuren aanpa
 
 * Links hebben geen herkenbare naam
 
-Mensen met een screenreader zullen de buttons zonder namen lezen als ''button''. Dit maakt het dan onbruikbaar voor mensen met een screenreader omdat ze dan niet weten voor wat die button is.
+Mensen met een screenreader zullen de links zonder namen lezen. Dit maakt het dan onbruikbaar voor screenreaders omdat ze dan niet weten voor wat die link is.
 
-Oplossing in code: buttons een naam geven waardoor de gebruiker weet waarvoor de button is.
+Oplossing in code: links een naam geven waardoor de gebruiker weet wat de link is.
 
 ### Navigatie
 
